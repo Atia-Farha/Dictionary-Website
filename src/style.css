@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #D9E3F2;
+    color: #0D1726;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+main {
+    flex-grow: 1;
+    width: 100%;
+    padding: 1em 0.5em 2em 0.5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5em;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: #3B0A5C;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+#inputWord {
+    background-color: #ECF1F9;
+    border: none;
+    padding: 1em 1.5em;
+    width: clamp(0px, 70vw, 500px);
+    border-radius: 50px 0 0 50px;
+    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.4);
+    -webkit-border-radius: 50px 0 0 50px;
+    -moz-border-radius: 50px 0 0 50px;
+    -ms-border-radius: 50px 0 0 50px;
+    -o-border-radius: 50px 0 0 50px;
+}
+
+#inputWord:focus {
+    border: 1px solid #3B0A5C;
+}
+
+#btnSearch {
+    cursor: pointer;
+    background-color: #3B0A5C;
+    color: #ECF1F9;
+    border: none;
+    padding: 1em 1.5em;
+    border-radius: 0 50px 50px 0;
+    box-shadow: 1px 2px 3px rgba(0, 0, 0, 0.4);
+    -webkit-border-radius: 0 50px 50px 0;
+    -moz-border-radius: 0 50px 50px 0;
+    -ms-border-radius: 0 50px 50px 0;
+    -o-border-radius: 0 50px 50px 0;
+}
+
+#btnSearch:active {
+    background-color: rgba(59, 10, 92, 0.9);
+}
+
+.loadingText {
+    color: gray;
+    text-align: center;
+}
+
+.result {
+    flex-grow: 1;
+    width: clamp(0px, 100%, 700px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.5em;
+}
+
+.word {
+    text-align: center;
+    font-size: 2.2em;
+    font-weight: 600;
+}
+
+.phonetic {
+    text-align: center;
+}
+
+.audio {
+    margin: 0 auto;
+}
+
+.titleColor {
+    color: #3B0A5C;
+}
+
+.paddingBox {
+    padding-left: clamp(0px, 15%, 60px);
+}
+
+footer {
+    padding: 0.7em;
+    background-color: #3B0A5C;
+    color: #D9E3F2;
+    text-align: center;
+}
+
+footer a {
+    color: #D9E3F2;
+}
+
+hr {
+    border-color: #3B0A5C;
+}
+
+a {
+    cursor: pointer;
+}
